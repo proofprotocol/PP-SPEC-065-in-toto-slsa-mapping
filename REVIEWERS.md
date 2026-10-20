@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-065: Proof of Efficacy Mapping to the in-toto Attestation Framework and SLSA
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 

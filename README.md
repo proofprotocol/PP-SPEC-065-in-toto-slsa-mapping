@@ -1,7 +1,7 @@
 # PP-SPEC-065: Proof of Efficacy Mapping to the in-toto Attestation Framework and SLSA
 
 **Status:** DRAFT v0.1
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®
+**Author:** Craig Thomas Ellrod
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-065-in-toto-Attestation-Framework-and-SLSA-Mapping.md`](./PP-SPEC-065-in-toto-Attestation-Framework-and-SLSA-Mapping.md)
@@ -32,4 +32,4 @@ The Proof Protocol mapping is independently authored. in-toto Attestation Framew
 
 SLSA Specification v1.2, developed by the SLSA working group, part of the Open Source Security Foundation, retrieved from https://slsa.dev/spec/v1.2/, © 2026 The Linux Foundation, under the terms of the Community Specification License 1.0 (attribution per Section 1.2; the Section 8.2 distribution disclaimer is reproduced in Section 10 of the specification). in-toto Attestation Framework specification v1.2, Copyright 2021 in-toto Developers, licensed under the Apache License, Version 2.0; in-toto is a Cloud Native Computing Foundation project. No upstream specification text is reproduced.
 
-Proof Protocol, ProofStamp, ProofBundle, and ProofRegister are trademarks of Nebulonium, Inc.
+Proof Protocol, ProofStamp, ProofBundle, and ProofRegister are trademarks of Craig Thomas Ellrod.

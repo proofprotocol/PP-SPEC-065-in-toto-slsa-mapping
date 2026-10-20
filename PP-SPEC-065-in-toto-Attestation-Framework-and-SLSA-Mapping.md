@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Status | DRAFT v0.1 |
-| Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
+| Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
 | License | Apache License 2.0 |
 | Maps to | in-toto Attestation Framework specification v1.2 and SLSA specification v1.2 |
@@ -67,7 +67,7 @@ Exact upstream construct names, type URIs, and identifiers SHOULD be taken from 
 | `predicateType` | A Proof Protocol predicate type URI in a namespace controlled by the Proof Protocol publisher, versioned with the Proof Protocol specification it encodes. | This mapping does not claim that any Proof Protocol predicate is vetted or listed by the in-toto maintainers. |
 | `predicate` | Carries or references the `packet.json` fields `verifier`, `proof_protocol.benchmark`, `proof_protocol.pes`, `proof_protocol.nist_pulse`, and `proof_protocol.witness`, plus the Proof Protocol verdicts. | MUST NOT omit **INVALID** status, the verifier verdict, or version context. |
 | ResourceDescriptor (`digest`, `uri`, `mediaType`, `annotations`) | References to `evidence.jsonl`, `verifier.txt`, `nist-pulse.json`, `witness.json`, `proofregister.json`, and `proofstamp.json` by digest. | Evidence files MUST remain byte-identical to those consumed by the verifier. |
-| Envelope (DSSE v1.0; `payloadType` `application/vnd.in-toto+json`; `signatures`, `keyid`) | Signature by the ProofBundle™ assembler, witness, or HACKERverse® over the Statement. | A DSSE signature authenticates the Statement. It does not replace verification of `evidence.jsonl` against `verifier.signer_key`. |
+| Envelope (DSSE v1.0; `payloadType` `application/vnd.in-toto+json`; `signatures`, `keyid`) | Signature by the ProofBundle™ assembler, witness, or the ProofStamp issuer over the Statement. | A DSSE signature authenticates the Statement. It does not replace verification of `evidence.jsonl` against `verifier.signer_key`. |
 | Bundle (grouped attestations) | MAY group a Proof Protocol attestation with SLSA Provenance and SLSA VSAs for the same tested product. | Grouping does not merge their semantics. |
 | SLSA Provenance (`https://slsa.dev/provenance/v1`): `buildDefinition`, `runDetails`, `builder.id` | Supply-chain context for the system/version under test, bound into the proof record version context by artifact digest. | Proof Protocol consumes build provenance as context. It does not emit SLSA Provenance for the tested product. |
 | SLSA Build Track and Source Track levels | Recorded as supply-chain posture of the tested product. | A SLSA level is not an efficacy result and MUST NOT be reported as one. |
@@ -105,7 +105,7 @@ A framework mapping therefore establishes **interoperability**, not architectura
 
 ## 9. Relationship to Proof Protocol
 
-This mapping is part of the Proof Protocol specification family maintained by Nebulonium, Inc.
+This mapping is part of the Proof Protocol specification family maintained by Craig Thomas Ellrod.
 
 The relationship is intentionally asymmetric:
 
