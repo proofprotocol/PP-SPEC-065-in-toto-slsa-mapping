@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | in-toto Attestation Framework specification v1.2 and SLSA specification v1.2 |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -99,7 +99,7 @@ External frameworks can identify **what to test or examine**, or how a result is
 
 No external framework is required for Proof Protocol to operate. An implementation MAY use the in-toto Attestation Framework and SLSA, another recognized framework or standard, a proprietary threat model, several frameworks simultaneously, or no external framework when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -119,7 +119,7 @@ The in-toto Attestation Framework is external work of the in-toto project under 
 
 SLSA is external work of the SLSA project, part of the Open Source Security Foundation. The SLSA specification is published under the **Community Specification License 1.0** (https://github.com/slsa-framework/slsa/blob/main/LICENSE.md), and the slsa.dev footer reads "© 2026 The Linux Foundation, under the terms of the Community Specification License 1.0" (https://slsa.dev/). Section 1.2 of that license states that attribution "is not required for implementations of the Specification"; it is required in derivative works based on Working Group materials.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted, licensed with conditions, or access-controlled, contributors MUST NOT copy upstream normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used.
 
@@ -137,7 +137,7 @@ Section 8.2 of the same license requires that "Any distributions of technical in
 
 > “THESE MATERIALS ARE PROVIDED “AS IS.” The Contributors and Licensees expressly disclaim any warranties (express, implied, or otherwise), including implied warranties of merchantability, non-infringement, fitness for a particular purpose, or title, related to the materials.  The entire risk as to implementing or otherwise using the materials is assumed by the implementer and user. IN NO EVENT WILL THE CONTRIBUTORS OR LICENSEES BE LIABLE TO ANY OTHER PARTY FOR LOST PROFITS OR ANY FORM OF INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OF ANY CHARACTER FROM ANY CAUSES OF ACTION OF ANY KIND WITH RESPECT TO THIS DELIVERABLE OR ITS GOVERNING AGREEMENT, WHETHER BASED ON BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), OR OTHERWISE, AND WHETHER OR NOT THE OTHER MEMBER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.”
 
-This disclaimer applies to the referenced SLSA materials. It does not alter the Apache License 2.0 terms of original Proof Protocol material.
+This disclaimer applies to the referenced SLSA materials. It does not alter the CC BY 4.0 terms of original Proof Protocol material.
 
 **in-toto (Apache License 2.0).** Apache-2.0 attaches notice obligations to redistribution of the Work or Derivative Works; this mapping redistributes neither. Recommended attribution line:
 
@@ -151,4 +151,4 @@ This mapping is versioned independently of the in-toto Attestation Framework and
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
