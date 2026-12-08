@@ -1,8 +1,11 @@
 # PP-SPEC-065: Proof of Efficacy Mapping to the in-toto Attestation Framework and SLSA
 
-**Status:** DRAFT v0.1
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
+**Status:** DRAFT v0.2
 **Author:** Craig Thomas Ellrod
-**License:** Proof Protocol License 1.1; text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). See LICENSE.md.
+**License:** CC BY 4.0. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-065-in-toto-Attestation-Framework-and-SLSA-Mapping.md`](./PP-SPEC-065-in-toto-Attestation-Framework-and-SLSA-Mapping.md)
 

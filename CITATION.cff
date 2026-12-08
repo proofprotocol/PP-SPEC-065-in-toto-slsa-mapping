@@ -5,8 +5,8 @@ type: software
 authors:
   - family-names: "Ellrod"
     given-names: "Craig"
-version: "0.1"
-date-released: "2026-10-08"
+version: "0.2"
+date-released: "2026-12-07"
 repository-code: "https://github.com/proofprotocol/PP-SPEC-065-in-toto-slsa-mapping"
 abstract: "A Proof Protocol mapping specification defining how proof records, ProofBundle, ProofStamp, and ProofRegister artifacts can be expressed as in-toto attestations (Statement, predicate, DSSE envelope) and how SLSA Provenance and Verification Summary Attestations relate to Proof Protocol verdicts, without changing what constitutes proof."
 keywords:
